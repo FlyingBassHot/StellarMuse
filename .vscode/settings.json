@@ -1,0 +1,48 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "124.223.2.162",
+            "port": 3306,
+            "driver": "MySQL",
+            "username": "db01",
+            "database": "db01",
+            "name": "my_remote_mysql"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "10.125.46.31",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "inner",
+            "database": "db01",
+            "username": "us1"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "10.125.9.227",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "inner",
+            "group": "inner",
+            "database": "db01",
+            "username": "root",
+            "askForPassword": true
+        }
+    ]
+}
